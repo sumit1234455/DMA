@@ -1,0 +1,101 @@
+Student_Name,Gender,Department,Year_of_Study,Program,Hostel_or_DayScholar,State_of_Origin,Region_Zone,Mother_Tongue,Festival_Celebrated,Folk_Song_of_State,Folk_Dance_of_State,Traditional_Dress_Style,Food_Cuisine_Preference,First_Generation_College_Student,Parental_Education_Level,Cross_Cultural_Participation,Linguistic_Diversity_Score,Regional_Diversity_Score,Cultural_Diversity_Score,Overall_Diversity_Index
+Arvind Yadav,Male,EE,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Salwar-Kameez,Eastern Indian,Yes,Graduate,No,0.93,0.61,0.45,0.71
+Gurpreet Singh,Male,CSE,2nd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Primary,Yes,0.99,0.73,0.65,0.96
+Deepak Verma,Male,IT,1st,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,Yes,Primary,No,0.44,0.92,0.53,0.98
+Vikas Chaudhary,Male,EE,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Kurta-Pajama,Eastern Indian,Yes,Postgraduate,Yes,0.61,0.42,0.89,0.69
+Swati Yadav,Female,ECE,1st,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Salwar-Kameez,North Indian,Yes,Primary,Yes,0.96,0.86,0.44,0.85
+Ravi Mishra,Male,ECE,2nd,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Saree,North Indian,Yes,Postgraduate,Yes,0.8,0.5,0.63,0.87
+Akash More,Male,IT,4th,B.Tech,Hostel,Maharashtra,West,Marathi,Ganesh Chaturthi,Powada,Lavani,Salwar-Kameez,Western Indian,No,Graduate,No,0.91,0.71,0.82,0.7
+Gurpreet Singh,Male,CE,4th,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Primary,Yes,0.75,0.7,0.88,0.61
+Vivek Singh,Male,CSE,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Saree,North Indian,Yes,Graduate,No,0.77,0.5,0.78,0.49
+Priya Jha,Female,IT,2nd,B.Tech,Hostel,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Kurta-Pajama,Eastern Indian,No,Secondary,No,0.48,0.74,0.53,0.43
+Rahul Sharma,Male,IT,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Kurta-Pajama,North Indian,Yes,Primary,No,0.43,0.46,0.63,0.46
+Amritpal Singh,Male,ME,2nd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Primary,Yes,0.48,0.76,0.59,0.81
+Harpreet Singh,Male,ME,4th,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,Yes,Primary,No,0.5,0.44,0.75,0.94
+Deepak Verma,Male,ME,4th,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,No,Secondary,Yes,0.84,0.53,0.97,0.99
+Pooja Singh,Female,ME,4th,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,Yes,Secondary,Yes,0.67,0.42,0.48,0.75
+Kirandeep Kaur,Female,CE,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Primary,No,0.77,0.76,0.97,0.41
+Nidhi Yadav,Female,IT,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,No,Primary,No,0.56,0.7,0.78,0.57
+Amritpal Singh,Male,ECE,4th,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Secondary,Yes,0.51,0.92,0.62,0.6
+Arvind Yadav,Male,CSE,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,No,Graduate,Yes,0.86,0.44,0.43,0.81
+Manpreet Singh,Male,CSE,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Secondary,No,0.98,0.52,0.5,0.51
+Deepak Verma,Male,ECE,2nd,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Formal Wear,North Indian,No,Graduate,Yes,0.45,0.79,0.93,0.61
+Lucy Marak,Female,CSE,2nd,B.Tech,Day Scholar,Meghalaya,North-East,Khasi,Wangala,Wangala Chant,Wangala Dance,Lungi,North-East Indian,No,Secondary,No,0.76,0.96,0.94,0.65
+Rashmi Singh,Female,CE,4th,B.Tech,Hostel,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Lungi,Eastern Indian,No,Graduate,Yes,0.45,0.81,0.5,0.64
+Tejinder Singh,Male,CE,1st,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Primary,Yes,0.47,0.89,0.64,0.63
+Anu Kumari,Female,ECE,3rd,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,Yes,Primary,Yes,0.85,0.93,0.81,0.7
+Pallavi Das,Female,EE,4th,B.Tech,Day Scholar,Assam,North-East,Assamese,Bihu,Bihu Geet,Bihu Dance,Lungi,North-East Indian,No,Secondary,Yes,0.54,0.89,0.91,0.72
+Ravi Mishra,Male,CE,4th,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Salwar-Kameez,North Indian,Yes,Secondary,No,0.85,0.79,0.79,0.59
+Pooja Singh,Female,CE,4th,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,No,Secondary,No,0.8,0.49,0.99,0.72
+Shweta Mishra,Female,ME,4th,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,No,Graduate,No,0.53,0.55,0.98,0.61
+Priya Jha,Female,IT,3rd,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Lungi,Eastern Indian,No,Primary,Yes,0.89,0.99,0.52,0.65
+Sagar Deshmukh,Male,EE,3rd,B.Tech,Hostel,Maharashtra,West,Marathi,Ganesh Chaturthi,Powada,Lavani,Formal Wear,Western Indian,No,Secondary,Yes,0.49,0.52,0.83,0.79
+Harpreet Singh,Male,CE,2nd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Primary,Yes,0.86,0.51,0.76,0.54
+Tejinder Singh,Male,ME,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Postgraduate,No,0.53,0.76,0.88,0.97
+Suraj Singh,Male,IT,4th,B.Tech,Hostel,Manipur,North-East,Manipuri,Yaoshang,Lai Haraoba,Raas Leela,Formal Wear,North-East Indian,No,Postgraduate,Yes,0.99,0.67,0.9,0.54
+Riya Das,Female,EE,3rd,B.Tech,Hostel,Assam,North-East,Assamese,Bihu,Bihu Geet,Bihu Dance,Formal Wear,North-East Indian,Yes,Primary,Yes,0.71,0.67,0.45,0.8
+Sagar Deshmukh,Male,CSE,3rd,B.Tech,Day Scholar,Maharashtra,West,Marathi,Ganesh Chaturthi,Powada,Lavani,Salwar-Kameez,Western Indian,Yes,Primary,No,0.61,0.98,0.96,0.52
+Amritpal Singh,Male,IT,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,Yes,Secondary,Yes,0.68,0.41,0.83,0.87
+Navjot Kaur,Female,IT,4th,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,No,Postgraduate,No,0.94,0.43,0.47,0.42
+Anita Devi,Female,ME,2nd,B.Tech,Hostel,Manipur,North-East,Manipuri,Yaoshang,Lai Haraoba,Raas Leela,Formal Wear,North-East Indian,Yes,Primary,No,0.93,0.54,0.7,0.5
+Navjot Kaur,Female,CE,3rd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,No,Graduate,Yes,0.52,0.69,0.45,0.93
+Lakshmi Iyer,Female,IT,4th,B.Tech,Day Scholar,Tamil Nadu,South,Tamil,Pongal,Kummi Paattu,Bharatanatyam,Salwar-Kameez,South Indian,Yes,Postgraduate,No,0.69,0.79,0.45,0.97
+Peter Kharkongor,Male,CSE,2nd,B.Tech,Hostel,Meghalaya,North-East,Khasi,Wangala,Wangala Chant,Wangala Dance,Kurta-Pajama,North-East Indian,No,Primary,Yes,0.41,0.55,0.98,0.42
+Jaspreet Singh,Male,ME,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,No,Primary,Yes,0.43,0.59,0.43,0.84
+Manpreet Singh,Male,EE,2nd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Secondary,Yes,0.61,0.66,0.84,0.95
+Harleen Kaur,Female,ECE,3rd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Postgraduate,Yes,0.66,0.88,0.84,0.86
+Anjali Verma,Female,IT,1st,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Kurta-Pajama,North Indian,Yes,Graduate,Yes,0.44,0.43,0.99,0.71
+Ankit Yadav,Male,EE,2nd,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,No,Secondary,Yes,0.51,0.55,0.45,0.74
+Gurpreet Singh,Male,ME,1st,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Primary,Yes,0.58,0.88,0.62,0.49
+Manish Singh,Male,ECE,1st,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Saree,Eastern Indian,No,Primary,Yes,0.77,0.75,0.6,0.46
+Manpreet Singh,Male,CSE,2nd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,Yes,Secondary,No,0.87,0.43,0.81,0.9
+Pooja Singh,Female,CE,2nd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,Yes,Postgraduate,No,0.9,0.61,0.88,0.67
+Harleen Kaur,Female,EE,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Secondary,No,0.52,0.56,0.72,0.43
+Rashmi Singh,Female,IT,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,Yes,Secondary,Yes,0.66,0.44,0.64,0.65
+Manish Singh,Male,CE,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Salwar-Kameez,Eastern Indian,No,Primary,Yes,0.48,0.62,0.5,0.72
+Suraj Singh,Male,ECE,4th,B.Tech,Hostel,Manipur,North-East,Manipuri,Yaoshang,Lai Haraoba,Raas Leela,Kurta-Pajama,North-East Indian,No,Secondary,No,0.65,0.83,0.54,0.63
+Abhishek Raj,Male,CE,4th,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Saree,Eastern Indian,No,Secondary,Yes,0.85,0.74,0.58,0.45
+Anjali Verma,Female,IT,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Formal Wear,North Indian,No,Secondary,No,0.51,0.74,0.95,0.4
+Tejinder Singh,Male,EE,1st,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Postgraduate,Yes,0.65,0.67,0.85,0.84
+Pratik Patil,Male,CSE,2nd,B.Tech,Day Scholar,Maharashtra,West,Marathi,Ganesh Chaturthi,Powada,Lavani,Kurta-Pajama,Western Indian,Yes,Graduate,No,0.87,0.86,0.58,0.67
+Deepak Verma,Male,CSE,2nd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Formal Wear,North Indian,Yes,Postgraduate,No,0.84,0.6,0.53,0.83
+Mitali Shinde,Female,ECE,4th,B.Tech,Hostel,Maharashtra,West,Marathi,Ganesh Chaturthi,Powada,Lavani,Saree,Western Indian,No,Secondary,Yes,0.65,0.66,0.85,0.91
+Shruti Gowda,Female,ME,4th,B.Tech,Hostel,Karnataka,South,Kannada,Dasara,Janapada Geete,Yakshagana,Salwar-Kameez,South Indian,Yes,Graduate,No,0.73,0.44,0.89,0.81
+Kavita Gupta,Female,EE,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Formal Wear,North Indian,Yes,Graduate,Yes,0.89,0.6,0.47,0.66
+Mary Sangma,Female,CE,2nd,B.Tech,Day Scholar,Meghalaya,North-East,Khasi,Wangala,Wangala Chant,Wangala Dance,Kurta-Pajama,North-East Indian,No,Secondary,Yes,0.82,0.85,0.75,0.42
+Sathish Reddy,Male,CSE,3rd,B.Tech,Day Scholar,Tamil Nadu,South,Tamil,Pongal,Kummi Paattu,Bharatanatyam,Saree,South Indian,No,Graduate,No,0.41,0.7,0.46,0.95
+Manish Singh,Male,CE,3rd,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Kurta-Pajama,Eastern Indian,Yes,Postgraduate,No,0.54,0.67,0.43,0.81
+Gurpreet Singh,Male,IT,4th,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,Yes,Primary,Yes,0.67,0.42,0.44,0.7
+Abhishek Raj,Male,ECE,2nd,B.Tech,Hostel,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Saree,Eastern Indian,No,Primary,Yes,0.7,0.72,0.42,0.44
+Amritpal Singh,Male,IT,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Secondary,Yes,0.88,0.8,0.61,0.59
+Priya Jha,Female,EE,2nd,B.Tech,Hostel,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,No,Postgraduate,No,0.78,0.41,0.7,0.58
+Suman Kumari,Female,EE,1st,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Lungi,Eastern Indian,No,Primary,Yes,0.56,0.63,0.55,0.99
+Jaspreet Singh,Male,ECE,3rd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,No,Secondary,No,0.78,0.97,0.95,0.54
+Ravi Mishra,Male,ECE,4th,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Saree,North Indian,Yes,Secondary,No,0.56,0.66,0.42,0.89
+Neha Sharma,Female,EE,2nd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Saree,North Indian,Yes,Secondary,Yes,0.48,0.83,0.51,0.55
+Manpreet Singh,Male,ECE,3rd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Primary,No,0.59,0.76,0.45,0.4
+Anu Kumari,Female,IT,3rd,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Lungi,Eastern Indian,No,Postgraduate,No,0.67,0.57,0.49,0.48
+Manpreet Singh,Male,CSE,2nd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,Yes,Secondary,No,0.88,0.81,0.81,0.94
+Swati Yadav,Female,CSE,4th,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,No,Graduate,Yes,0.42,1.0,0.87,0.77
+Jaspreet Singh,Male,IT,3rd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Graduate,No,0.92,0.47,0.79,0.51
+Navjot Kaur,Female,IT,2nd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Secondary,No,0.89,0.44,0.89,0.77
+Nayan Barman,Male,CE,2nd,B.Tech,Day Scholar,Assam,North-East,Assamese,Bihu,Bihu Geet,Bihu Dance,Lungi,North-East Indian,No,Primary,No,0.44,0.92,0.92,0.54
+Amritpal Singh,Male,IT,1st,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,No,Secondary,Yes,0.88,0.43,0.7,0.97
+Manish Singh,Male,ECE,2nd,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Kurta-Pajama,Eastern Indian,No,Graduate,Yes,0.81,0.4,0.79,0.69
+Rashmi Singh,Female,CSE,1st,B.Tech,Day Scholar,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,Yes,Secondary,No,0.85,0.62,0.51,0.92
+Kiran Reddy,Male,ME,4th,B.Tech,Hostel,Karnataka,South,Kannada,Dasara,Janapada Geete,Yakshagana,Saree,South Indian,Yes,Secondary,No,0.57,0.42,0.44,0.94
+Pooja Singh,Female,ME,4th,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Saree,North Indian,No,Graduate,Yes,0.7,0.61,0.48,0.51
+Biren Singh,Male,CE,1st,B.Tech,Hostel,Manipur,North-East,Manipuri,Yaoshang,Lai Haraoba,Raas Leela,Lungi,North-East Indian,No,Secondary,No,0.91,0.54,0.68,0.88
+Manpreet Singh,Male,ECE,1st,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,Yes,Primary,Yes,0.85,0.43,0.7,0.73
+Ankit Yadav,Male,IT,3rd,B.Tech,Hostel,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Lungi,North Indian,Yes,Primary,No,0.77,0.41,0.57,0.88
+Tapan Das,Male,IT,4th,B.Tech,Day Scholar,Assam,North-East,Assamese,Bihu,Bihu Geet,Bihu Dance,Salwar-Kameez,North-East Indian,No,Postgraduate,No,0.45,0.94,0.51,0.5
+Rashmi Singh,Female,ECE,4th,B.Tech,Hostel,Bihar,East,Bhojpuri,Chhath Puja,Sohar,Jat-Jatin,Formal Wear,Eastern Indian,Yes,Graduate,Yes,0.46,0.62,0.68,0.47
+Harpreet Singh,Male,EE,3rd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Graduate,Yes,0.8,0.55,0.85,0.65
+Jaspreet Singh,Male,IT,4th,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Salwar-Kameez,North Indian,No,Primary,No,0.5,0.87,0.4,0.54
+Harpreet Singh,Male,ECE,4th,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,No,Secondary,Yes,0.68,0.54,0.97,0.53
+Neha Sharma,Female,EE,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Kurta-Pajama,North Indian,Yes,Postgraduate,Yes,0.67,0.43,0.74,0.97
+Manpreet Singh,Male,ECE,4th,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Formal Wear,North Indian,Yes,Graduate,Yes,0.55,0.89,0.65,0.56
+Simran Kaur,Female,IT,2nd,B.Tech,Hostel,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Saree,North Indian,No,Secondary,No,0.43,0.79,0.87,0.84
+Anjali Verma,Female,IT,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Formal Wear,North Indian,Yes,Primary,Yes,0.83,0.45,0.91,0.61
+Pooja Singh,Female,CE,3rd,B.Tech,Day Scholar,Uttar Pradesh,North,Hindi,Holi,Birha,Kathak,Kurta-Pajama,North Indian,Yes,Secondary,No,0.64,0.99,0.84,0.8
+Manjot Kaur,Female,IT,3rd,B.Tech,Day Scholar,Punjab,North,Punjabi,Vaisakhi,Giddha Song,Bhangra,Lungi,North Indian,Yes,Primary,Yes,0.65,0.89,0.42,0.71
